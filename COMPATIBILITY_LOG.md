@@ -2374,3 +2374,12 @@
 - Rules count: 22 .mdc files
 - Status: ✅ All rules compatible
 
+## 2026-12-25 — Daily Compatibility Check
+
+- Next.js latest: v16.5.3
+- @supabase/supabase-js latest: v2.121.0
+- Stripe latest: v23.4.0
+- @supabase/ssr latest: v0.12.7
+- Rules count: 22 .mdc files
+- Status: ✅ All rules compatible
+
